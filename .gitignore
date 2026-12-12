@@ -1,0 +1,5 @@
+# Build intermediates (produced by build.sh)
+*.o
+payload.elf
+payload.bin
+payload.gz
