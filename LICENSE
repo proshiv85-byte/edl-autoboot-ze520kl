@@ -19,9 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-The vendored file `mkbootimg` is third-party and is licensed separately under
-BSD-3-Clause (Copyright (c) 2013, The Linux Foundation). Its notice is retained
-in the file header. See THIRD_PARTY.md.
